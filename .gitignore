@@ -4,3 +4,6 @@ __pycache__/
 data/store.db
 *.pyc
 data/productList/
+
+scripts/node_modules/
+.env

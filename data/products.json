@@ -25,7 +25,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress/item%20%20%281%29.jpeg",
+      "/media/Dress/item%20%20%282%29.jpeg",
+      "/media/Dress/item%20%20%283%29.jpeg"
+    ],
+    "size_chart_url": "/media/Dress/size%20chart.jpeg"
   },
   "dress-002": {
     "folder": "Dress (2)",
@@ -53,7 +60,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%282%29/item%20%281%29.jpeg",
+      "/media/Dress%20%282%29/item%20%282%29.jpeg",
+      "/media/Dress%20%282%29/item%20%283%29.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%282%29/size%20chart%20%282%29.jpeg"
   },
   "dress-003": {
     "folder": "Dress (3)",
@@ -81,7 +95,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%283%29/item%20%281%29.jpeg",
+      "/media/Dress%20%283%29/item%20%282%29.jpeg",
+      "/media/Dress%20%283%29/item%20%283%29.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%283%29/size%20chart%20-%20Copy.jpeg"
   },
   "dress-004": {
     "folder": "Dress (4)",
@@ -109,7 +130,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%284%29/WhatsApp%20Image%202026-12-06%20at%2010.50.53%20AM.jpeg",
+      "/media/Dress%20%284%29/WhatsApp%20Image%202026-12-06%20at%2010.50.54%20AM%20%281%29.jpeg",
+      "/media/Dress%20%284%29/WhatsApp%20Image%202026-12-06%20at%2010.50.54%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%284%29/size%20chart%20-%20Copy%20%2813%29%20-%20Copy.jpeg"
   },
   "dress-005": {
     "folder": "Dress (5)",
@@ -137,7 +165,17 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%285%29/item%20%281%29.jpeg",
+      "/media/Dress%20%285%29/item%20%282%29.jpeg",
+      "/media/Dress%20%285%29/item%20%283%29.jpeg",
+      "/media/Dress%20%285%29/item%20%284%29.jpeg",
+      "/media/Dress%20%285%29/item%20%285%29.jpeg",
+      "/media/Dress%20%285%29/item%20%286%29.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%285%29/size%20chart%20-%20Copy%20%2812%29%20-%20Copy.jpeg"
   },
   "dress-006": {
     "folder": "Dress (6)",
@@ -165,7 +203,15 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%286%29/item%20%281%29.jpeg",
+      "/media/Dress%20%286%29/item%20%282%29.jpeg",
+      "/media/Dress%20%286%29/item%20%283%29.jpeg",
+      "/media/Dress%20%286%29/item%20%284%29.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%286%29/size%20chart%20-%20Copy%20%2811%29%20-%20Copy.jpeg"
   },
   "dress-007": {
     "folder": "Dress (7)",
@@ -193,7 +239,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%287%29/item%20%281%29.jpeg",
+      "/media/Dress%20%287%29/item%20%282%29.jpeg",
+      "/media/Dress%20%287%29/item%20%283%29.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%287%29/size%20chart%20-%20Copy%20%2810%29.jpeg"
   },
   "dress-008": {
     "folder": "Dress (8)",
@@ -221,7 +274,15 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%288%29/item%20%281%29.jpeg",
+      "/media/Dress%20%288%29/item%20%282%29.jpeg",
+      "/media/Dress%20%288%29/item%20%283%29.jpeg",
+      "/media/Dress%20%288%29/item%20%284%29.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%288%29/size%20chart%20-%20Copy%20%2810%29%20-%20Copy.jpeg"
   },
   "dress-009": {
     "folder": "Dress (9)",
@@ -249,7 +310,15 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%289%29/WhatsApp%20Image%202026-12-06%20at%2010.51.25%20AM%20%281%29.jpeg",
+      "/media/Dress%20%289%29/WhatsApp%20Image%202026-12-06%20at%2010.51.25%20AM%20%282%29.jpeg",
+      "/media/Dress%20%289%29/WhatsApp%20Image%202026-12-06%20at%2010.51.25%20AM.jpeg",
+      "/media/Dress%20%289%29/WhatsApp%20Image%202026-12-06%20at%2010.51.26%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%289%29/size%20chart%20-%20Copy%20%289%29.jpeg"
   },
   "dress-010": {
     "folder": "Dress (10)",
@@ -277,7 +346,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2810%29/WhatsApp%20Image%202026-12-06%20at%2010.51.28%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2810%29/WhatsApp%20Image%202026-12-06%20at%2010.51.28%20AM%20%282%29.jpeg",
+      "/media/Dress%20%2810%29/WhatsApp%20Image%202026-12-06%20at%2010.51.28%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2810%29/size%20chart%20-%20Copy%20-%20Copy%20%283%29.jpeg"
   },
   "dress-011": {
     "folder": "Dress (11)",
@@ -305,7 +381,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2811%29/WhatsApp%20Image%202026-12-06%20at%2010.51.15%20AM%20%282%29.jpeg",
+      "/media/Dress%20%2811%29/WhatsApp%20Image%202026-12-06%20at%2010.51.18%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2811%29/WhatsApp%20Image%202026-12-06%20at%2010.51.18%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2811%29/size%20chart%20-%20Copy%20-%20Copy%20%284%29.jpeg"
   },
   "dress-012": {
     "folder": "Dress (12)",
@@ -333,7 +416,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2812%29/WhatsApp%20Image%202026-12-06%20at%2010.51.09%20AM.jpeg",
+      "/media/Dress%20%2812%29/WhatsApp%20Image%202026-12-06%20at%2010.51.11%20AM.jpeg",
+      "/media/Dress%20%2812%29/WhatsApp%20Image%202026-12-06%20at%2010.51.12%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2812%29/size%20chart%20-%20Copy%20-%20Copy%20%285%29.jpeg"
   },
   "dress-013": {
     "folder": "Dress (13)",
@@ -361,7 +451,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2813%29/WhatsApp%20Image%202026-12-06%20at%2010.51.14%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2813%29/WhatsApp%20Image%202026-12-06%20at%2010.51.15%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2813%29/WhatsApp%20Image%202026-12-06%20at%2010.51.15%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2813%29/size%20chart%20-%20Copy%20-%20Copy%20%286%29.jpeg"
   },
   "dress-014": {
     "folder": "Dress (14)",
@@ -389,7 +486,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2814%29/WhatsApp%20Image%202026-12-06%20at%2010.51.18%20AM%20%282%29.jpeg",
+      "/media/Dress%20%2814%29/WhatsApp%20Image%202026-12-06%20at%2010.51.19%20AM.jpeg",
+      "/media/Dress%20%2814%29/WhatsApp%20Image%202026-12-06%20at%2010.51.20%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2814%29/size%20chart%20-%20Copy%20-%20Copy.jpeg"
   },
   "dress-015": {
     "folder": "Dress (15)",
@@ -417,7 +521,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2815%29/WhatsApp%20Image%202026-12-06%20at%2010.51.21%20AM.jpeg",
+      "/media/Dress%20%2815%29/WhatsApp%20Image%202026-12-06%20at%2010.51.22%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2815%29/WhatsApp%20Image%202026-12-06%20at%2010.51.22%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2815%29/size%20chart%20-%20Copy%20%282%29.jpeg"
   },
   "dress-016": {
     "folder": "Dress (16)",
@@ -445,7 +556,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2816%29/WhatsApp%20Image%202026-12-06%20at%2010.51.26%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2816%29/WhatsApp%20Image%202026-12-06%20at%2010.51.27%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2816%29/WhatsApp%20Image%202026-12-06%20at%2010.51.27%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2816%29/size%20chart%20-%20Copy%20%282%29%20-%20Copy.jpeg"
   },
   "dress-017": {
     "folder": "Dress (17)",
@@ -473,7 +591,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2817%29/WhatsApp%20Image%202026-12-06%20at%2011.08.39%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2817%29/WhatsApp%20Image%202026-12-06%20at%2011.08.39%20AM.jpeg",
+      "/media/Dress%20%2817%29/WhatsApp%20Image%202026-12-06%20at%2011.08.40%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2817%29/size%20chart%20-%20Copy%20%283%29.jpeg"
   },
   "dress-018": {
     "folder": "Dress (18)",
@@ -501,7 +626,16 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2818%29/WhatsApp%20Image%202026-12-06%20at%2011.08.41%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2818%29/WhatsApp%20Image%202026-12-06%20at%2011.08.41%20AM.jpeg",
+      "/media/Dress%20%2818%29/WhatsApp%20Image%202026-12-06%20at%2011.08.47%20AM.jpeg",
+      "/media/Dress%20%2818%29/WhatsApp%20Image%202026-12-06%20at%2011.08.48%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2818%29/WhatsApp%20Image%202026-12-06%20at%2011.08.49%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2818%29/size%20chart%20-%20Copy%20%284%29%20-%20Copy.jpeg"
   },
   "dress-019": {
     "folder": "Dress (19)",
@@ -529,7 +663,16 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2819%29/WhatsApp%20Image%202026-12-06%20at%2011.08.48%20AM.jpeg",
+      "/media/Dress%20%2819%29/WhatsApp%20Image%202026-12-06%20at%2011.08.49%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2819%29/WhatsApp%20Image%202026-12-06%20at%2011.08.49%20AM%20%282%29.jpeg",
+      "/media/Dress%20%2819%29/WhatsApp%20Image%202026-12-06%20at%2011.08.50%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2819%29/WhatsApp%20Image%202026-12-06%20at%2011.08.50%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2819%29/size%20chart%20-%20Copy%20%284%29.jpeg"
   },
   "dress-020": {
     "folder": "Dress (20)",
@@ -557,7 +700,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2820%29/WhatsApp%20Image%202026-12-06%20at%2010.51.12%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2820%29/WhatsApp%20Image%202026-12-06%20at%2010.51.14%20AM.jpeg",
+      "/media/Dress%20%2820%29/WhatsApp%20Image%202026-12-06%20at%2011.08.51%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2820%29/size%20chart%20-%20Copy%20%285%29.jpeg"
   },
   "dress-021": {
     "folder": "Dress (21)",
@@ -585,7 +735,13 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2821%29/WhatsApp%20Image%202026-12-06%20at%2011.08.50%20AM%20%282%29.jpeg",
+      "/media/Dress%20%2821%29/WhatsApp%20Image%202026-12-06%20at%2011.08.51%20AM%20%281%29.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2821%29/size%20chart%20-%20Copy%20%286%29.jpeg"
   },
   "dress-022": {
     "folder": "Dress (22)",
@@ -613,7 +769,15 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2822%29/WhatsApp%20Image%202026-12-06%20at%2011.08.53%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2822%29/WhatsApp%20Image%202026-12-06%20at%2011.08.53%20AM%20%282%29.jpeg",
+      "/media/Dress%20%2822%29/WhatsApp%20Image%202026-12-06%20at%2011.08.53%20AM.jpeg",
+      "/media/Dress%20%2822%29/WhatsApp%20Image%202026-12-06%20at%2011.08.54%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2822%29/size%20chart%20-%20Copy%20%287%29.jpeg"
   },
   "dress-023": {
     "folder": "Dress (23)",
@@ -641,7 +805,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2823%29/WhatsApp%20Image%202026-12-06%20at%2011.08.51%20AM%20%282%29.jpeg",
+      "/media/Dress%20%2823%29/WhatsApp%20Image%202026-12-06%20at%2011.08.52%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2823%29/WhatsApp%20Image%202026-12-06%20at%2011.08.52%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2823%29/size%20chart%20-%20Copy%20%288%29.jpeg"
   },
   "dress-024": {
     "folder": "Dress (24)",
@@ -669,7 +840,15 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2824%29/WhatsApp%20Image%202026-12-04%20at%205.35.39%20PM%20%284%29.jpeg",
+      "/media/Dress%20%2824%29/WhatsApp%20Image%202026-12-06%20at%2011.08.54%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2824%29/WhatsApp%20Image%202026-12-06%20at%2011.08.54%20AM%20%282%29.jpeg",
+      "/media/Dress%20%2824%29/WhatsApp%20Image%202026-12-06%20at%2011.08.55%20AM.jpeg"
+    ],
+    "size_chart_url": null
   },
   "dress-025": {
     "folder": "Dress (25)",
@@ -697,7 +876,14 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2825%29/WhatsApp%20Image%202026-12-06%20at%2010.50.57%20AM.jpeg",
+      "/media/Dress%20%2825%29/WhatsApp%20Image%202026-12-06%20at%2010.51.02%20AM.jpeg",
+      "/media/Dress%20%2825%29/WhatsApp%20Image%202026-12-06%20at%2010.51.03%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2825%29/size%20chart%20-%20Copy%20%285%29%20-%20Copy.jpeg"
   },
   "dress-026": {
     "folder": "Dress (26)",
@@ -725,7 +911,13 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2826%29/WhatsApp%20Image%202026-12-06%20at%2010.50.55%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2826%29/WhatsApp%20Image%202026-12-06%20at%2010.50.55%20AM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2826%29/size%20chart%20-%20Copy%20%286%29%20-%20Copy.jpeg"
   },
   "dress-027": {
     "folder": "Dress (27)",
@@ -753,7 +945,13 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2827%29/WhatsApp%20Image%202026-12-06%20at%2011.08.55%20AM%20%281%29.jpeg",
+      "/media/Dress%20%2827%29/WhatsApp%20Image%202026-12-06%20at%2011.08.55%20AM%20%282%29.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2827%29/size%20chart%20-%20Copy%20%288%29%20-%20Copy.jpeg"
   },
   "dress-028": {
     "folder": "Dress (28)",
@@ -781,6 +979,18 @@
     "fabric": null,
     "fit_notes": null,
     "styling_tip": null,
-    "description": null
+    "description": null,
+    "category": "DRESSES",
+    "images": [
+      "/media/Dress%20%2828%29/item%20%20%281%29.jpeg",
+      "/media/Dress%20%2828%29/item%20%20%282%29.jpeg",
+      "/media/Dress%20%2828%29/item%20%20%283%29.jpeg",
+      "/media/Dress%20%2828%29/item%20%20%284%29.jpeg",
+      "/media/Dress%20%2828%29/item%20%20%285%29.jpeg",
+      "/media/Dress%20%2828%29/item%20%20%286%29.jpeg",
+      "/media/Dress%20%2828%29/WhatsApp%20Image%202026-12-04%20at%205.35.39%20PM.jpeg",
+      "/media/Dress%20%2828%29/WhatsApp%20Image%202026-12-04%20at%205.35.40%20PM.jpeg"
+    ],
+    "size_chart_url": "/media/Dress%20%2828%29/size%20chart%20-%20Copy%20%287%29%20-%20Copy.jpeg"
   }
 }

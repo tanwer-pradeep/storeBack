@@ -1,18 +1,17 @@
 import json
-import sqlite3
 import uuid
 from datetime import datetime, timezone
-from typing import List
+from typing import Any, List
 
 from fastapi import APIRouter, Depends, HTTPException
 
 from .. import config, schemas, services
-from ..db import get_db
+from ..db import Database, get_db
 
 router = APIRouter(tags=["orders"])
 
 
-def _row_to_order(row: sqlite3.Row) -> dict:
+def _row_to_order(row: Any) -> dict:
     return {
         "id": row["id"],
         "status": row["status"],
@@ -53,7 +52,7 @@ def validate_promo(body: schemas.PromoCheckIn):
 def checkout(
     body: schemas.CheckoutIn,
     cid: str = Depends(services.client_id),
-    db: sqlite3.Connection = Depends(get_db),
+    db: Database = Depends(get_db),
 ):
     """Turns the visitor's cart into an order (prices re-computed server side),
     then empties the cart and clears the promo."""
@@ -95,7 +94,7 @@ def checkout(
 
 
 @router.get("/orders", response_model=List[schemas.OrderOut])
-def my_orders(cid: str = Depends(services.client_id), db: sqlite3.Connection = Depends(get_db)):
+def my_orders(cid: str = Depends(services.client_id), db: Database = Depends(get_db)):
     rows = db.execute(
         "SELECT * FROM orders WHERE client_id=? ORDER BY created_at DESC", (cid,)
     ).fetchall()
@@ -106,7 +105,7 @@ def my_orders(cid: str = Depends(services.client_id), db: sqlite3.Connection = D
 def get_order(
     order_id: str,
     cid: str = Depends(services.client_id),
-    db: sqlite3.Connection = Depends(get_db),
+    db: Database = Depends(get_db),
 ):
     row = db.execute(
         "SELECT * FROM orders WHERE id=? AND client_id=?", (order_id.upper(), cid)
@@ -117,8 +116,8 @@ def get_order(
 
 
 @router.post("/newsletter", response_model=schemas.NewsletterOut)
-def subscribe(body: schemas.NewsletterIn, db: sqlite3.Connection = Depends(get_db)):
-    db.execute("INSERT OR IGNORE INTO newsletter (email) VALUES (?)", (body.email.lower(),))
+def subscribe(body: schemas.NewsletterIn, db: Database = Depends(get_db)):
+    db.execute("INSERT INTO newsletter (email) VALUES (?) ON CONFLICT DO NOTHING", (body.email.lower(),))
     return {
         "message": "Welcome to Elvora Lux Club!",
         "promo_code": "ELVORA20",

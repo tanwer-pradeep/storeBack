@@ -1,0 +1,9 @@
+{
+  "name": "elvora-lux-backend-scripts",
+  "private": true,
+  "type": "module",
+  "description": "One-off maintenance scripts (not part of the deployed API)",
+  "dependencies": {
+    "@vercel/blob": "^1.0.0"
+  }
+}

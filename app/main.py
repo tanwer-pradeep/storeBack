@@ -26,7 +26,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Product photos and size charts: /media/<folder>/<file>
+# Local dev only: serves photos from data/productList. In production the product image URLs
+# point at Vercel Blob and this folder does not exist (mount is then a harmless 404).
 app.mount("/media", StaticFiles(directory=str(config.PRODUCT_DIR), check_dir=False), name="media")
 
 app.include_router(catalog_router.router, prefix="/api")
@@ -37,11 +38,11 @@ app.include_router(orders.router, prefix="/api")
 
 @app.get("/api/health", tags=["meta"])
 def health():
-    return {"status": "ok", "products": len(catalog.products)}
+    return {"status": "ok", "products": len(catalog.all())}
 
 
 @app.post("/api/admin/reload-catalog", tags=["meta"])
 def reload_catalog():
-    """Re-scan productList and products.json without restarting (dev convenience)."""
+    """Re-read products.json without restarting (dev convenience)."""
     catalog.reload()
-    return {"products": len(catalog.products)}
+    return {"products": len(catalog.all())}

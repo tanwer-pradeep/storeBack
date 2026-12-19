@@ -18,7 +18,14 @@ for name, photos in {"Dress": 2, "Dress (2)": 1, "Dress (10)": 3}.items():
 os.environ["PRODUCT_DIR"] = str(_products)
 os.environ["PRODUCTS_META"] = str(_tmp / "products.json")
 os.environ["DB_PATH"] = str(_tmp / "store.db")
+os.environ.pop("DATABASE_URL", None)  # tests always use SQLite
+os.environ.pop("POSTGRES_URL", None)
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+# Build products.json from the fake folders (also exercises the sync script).
+from scripts.sync_catalog import sync  # noqa: E402
+
+sync(_products, _tmp / "products.json")
 
 from fastapi.testclient import TestClient  # noqa: E402
 

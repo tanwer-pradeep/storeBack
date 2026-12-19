@@ -5,14 +5,18 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
 
-# Folder that holds one sub-folder per product (photos + size chart image).
+# Local photo folder (one sub-folder per product). Only used by scripts/sync_catalog.py
+# and for serving /media in local dev; production serves photos from Vercel Blob.
 PRODUCT_DIR = Path(
     os.getenv("PRODUCT_DIR", str(DATA_DIR / "productList"))
 ).resolve()
 
-# Editable catalog metadata (titles, prices, sizes ...). Auto-created on first run.
+# Catalog source of truth (titles, prices, sizes, image URLs). Committed, read-only at runtime.
 PRODUCTS_META = Path(os.getenv("PRODUCTS_META", str(DATA_DIR / "products.json")))
+# Local-dev SQLite file, used only when no Postgres URL is configured.
 DB_PATH = Path(os.getenv("DB_PATH", str(DATA_DIR / "store.db")))
+# Production: Neon Postgres. The Vercel integration sets DATABASE_URL (pooled) and POSTGRES_URL.
+DATABASE_URL = os.getenv("DATABASE_URL") or os.getenv("POSTGRES_URL")
 
 CORS_ORIGINS = [
     o.strip()

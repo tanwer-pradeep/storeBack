@@ -107,3 +107,23 @@ def test_promo_validate_and_newsletter(client):
     assert client.post("/api/promos/validate", json={"code": "x"}).json()["valid"] is False
     r = client.post("/api/newsletter", json={"email": "a@b.co"})
     assert r.json()["promoCode"] == "ELVORA20"
+
+
+def test_sync_is_idempotent_and_keeps_edits(tmp_path):
+    import json
+
+    from scripts.sync_catalog import sync
+
+    photos = tmp_path / "productList" / "Top (3)"
+    photos.mkdir(parents=True)
+    (photos / "a.jpeg").write_bytes(b"x")
+    meta = tmp_path / "products.json"
+    assert sync(tmp_path / "productList", meta)["added"] == 1
+    data = json.loads(meta.read_text())
+    data["top-003"]["price"] = 777
+    data["top-003"]["images"] = ["https://blob.example/a.jpeg"]  # as if uploaded
+    meta.write_text(json.dumps(data))
+    assert sync(tmp_path / "productList", meta)["added"] == 0
+    kept = json.loads(meta.read_text())["top-003"]
+    assert kept["price"] == 777 and kept["images"] == ["https://blob.example/a.jpeg"]
+    assert kept["category"] == "TOPS"

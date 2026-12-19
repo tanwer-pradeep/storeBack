@@ -2,7 +2,7 @@
 
 FastAPI backend for the storefront. Products come from `data/productList`, everything else is stored in SQLite (`data/store.db`).
 
-## Run
+## Run locally
 
 ```bash
 cd backend
@@ -12,14 +12,39 @@ uvicorn app.main:app --reload --port 8000   # docs at http://localhost:8000/docs
 pytest
 ```
 
-Env vars: `PRODUCT_DIR`, `PRODUCTS_META`, `DB_PATH`, `CORS_ORIGINS` (see `app/config.py`).
+With no `DATABASE_URL` the API uses a local SQLite file (`data/store.db`); with `DATABASE_URL`
+set it uses Postgres. Env vars are listed in `.env.example`.
 
 ## Catalog data
 
-Each sub-folder of `productList` is one product (photos + the image named `size chart*`).
-Names, prices, sizes, colors, badges ... go in `data/products.json` (auto-created with
-placeholders, ids like `dress-001`). Edit it, then restart or `POST /api/admin/reload-catalog`.
-New folders are appended automatically; your edits are never overwritten.
+`data/products.json` is the single source of truth (committed, read-only at runtime). Each entry
+has the image URLs plus hand-editable fields: title, price, originalPrice, sizes, colors, badge, fabric ...
+
+```bash
+python -m scripts.sync_catalog      # add new folders from data/productList (never overwrites your edits)
+```
+
+To move photos to Vercel Blob (one-off, and again whenever you add photos):
+
+```bash
+cd scripts && npm install
+BLOB_READ_WRITE_TOKEN=... node upload_images.mjs --dry-run   # preview
+BLOB_READ_WRITE_TOKEN=... node upload_images.mjs             # upload + rewrite URLs in products.json
+```
+
+Commit the updated `products.json`, then push to redeploy.
+
+## Deploy to Vercel
+
+1. Vercel dashboard: **Add New -> Project**, import this repo (leave the Root Directory as is).
+2. **Storage tab -> Create -> Neon (Postgres)**, connect it to the project. This adds `DATABASE_URL`.
+3. **Storage tab -> Create -> Blob**, connect it. This adds `BLOB_READ_WRITE_TOKEN`
+   (also run `vercel env pull` or copy it for the upload script above).
+4. Settings -> Environment Variables: set `CORS_ORIGINS` to your frontend URL(s).
+5. Run the upload script, commit `data/products.json`, push. Vercel redeploys.
+6. Check `https://<project>.vercel.app/api/health` and `/docs`.
+
+Tables are created automatically on the first request. `index.py` is the Vercel entrypoint.
 
 ## Identity
 
@@ -51,7 +76,7 @@ No login yet. The frontend creates a UUID once, stores it in `localStorage` and 
 | POST | `/newsletter` | Footer signup |
 | GET | `/health` | Liveness |
 
-Images are served at `/media/<folder>/<file>` (URLs are already in each product).
+Image URLs are inside each product (Vercel Blob in production; `/media/...` locally).
 
 ## Not built yet
 

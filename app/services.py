@@ -1,11 +1,11 @@
 """Shared business logic: client identity, promo rules and cart pricing."""
 import re
-import sqlite3
 from typing import Any, Dict, List, Optional, Tuple
 
 from fastapi import Header, HTTPException
 
 from . import config
+from .db import Database
 from .catalog import catalog
 
 _CLIENT_RE = re.compile(r"^[A-Za-z0-9_-]{8,64}$")
@@ -43,12 +43,12 @@ def shipping_for(subtotal: int) -> int:
 
 
 # ---------- cart ----------
-def _get_promo(db: sqlite3.Connection, cid: str) -> Optional[str]:
+def _get_promo(db: Database, cid: str) -> Optional[str]:
     row = db.execute("SELECT promo_code FROM cart_meta WHERE client_id=?", (cid,)).fetchone()
     return row["promo_code"] if row else None
 
 
-def cart_lines(db: sqlite3.Connection, cid: str) -> List[Dict[str, Any]]:
+def cart_lines(db: Database, cid: str) -> List[Dict[str, Any]]:
     """Cart rows joined with live catalog data. Lines whose product no longer
     exists or is out of stock are dropped from the result."""
     rows = db.execute(
@@ -85,7 +85,7 @@ def totals(lines: List[Dict[str, Any]], promo_code: Optional[str]) -> Dict[str, 
     }
 
 
-def build_cart(db: sqlite3.Connection, cid: str) -> Dict[str, Any]:
+def build_cart(db: Database, cid: str) -> Dict[str, Any]:
     lines = cart_lines(db, cid)
     promo = _get_promo(db, cid)
     t = totals(lines, promo)

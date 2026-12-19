@@ -1,16 +1,15 @@
-import sqlite3
 
 from fastapi import APIRouter, Depends, HTTPException, Response
 
 from .. import config, schemas, services
 from ..catalog import catalog
-from ..db import get_db
+from ..db import Database, get_db
 
 router = APIRouter(prefix="/cart", tags=["cart"])
 
 
 @router.get("", response_model=schemas.CartOut)
-def get_cart(cid: str = Depends(services.client_id), db: sqlite3.Connection = Depends(get_db)):
+def get_cart(cid: str = Depends(services.client_id), db: Database = Depends(get_db)):
     return services.build_cart(db, cid)
 
 
@@ -18,7 +17,7 @@ def get_cart(cid: str = Depends(services.client_id), db: sqlite3.Connection = De
 def add_item(
     body: schemas.CartItemIn,
     cid: str = Depends(services.client_id),
-    db: sqlite3.Connection = Depends(get_db),
+    db: Database = Depends(get_db),
 ):
     """Adds a line, or increases quantity if the same product+size+color is already in the bag."""
     product = catalog.get(body.product_id)
@@ -45,7 +44,7 @@ def set_quantity(
     line_id: int,
     body: schemas.CartQtyIn,
     cid: str = Depends(services.client_id),
-    db: sqlite3.Connection = Depends(get_db),
+    db: Database = Depends(get_db),
 ):
     """Sets the absolute quantity; 0 removes the line."""
     owned = db.execute(
@@ -64,14 +63,14 @@ def set_quantity(
 def remove_item(
     line_id: int,
     cid: str = Depends(services.client_id),
-    db: sqlite3.Connection = Depends(get_db),
+    db: Database = Depends(get_db),
 ):
     db.execute("DELETE FROM cart_items WHERE id=? AND client_id=?", (line_id, cid))
     return services.build_cart(db, cid)
 
 
 @router.delete("", response_model=schemas.CartOut)
-def clear_cart(cid: str = Depends(services.client_id), db: sqlite3.Connection = Depends(get_db)):
+def clear_cart(cid: str = Depends(services.client_id), db: Database = Depends(get_db)):
     db.execute("DELETE FROM cart_items WHERE client_id=?", (cid,))
     db.execute("DELETE FROM cart_meta WHERE client_id=?", (cid,))
     return services.build_cart(db, cid)
@@ -81,7 +80,7 @@ def clear_cart(cid: str = Depends(services.client_id), db: sqlite3.Connection = 
 def apply_promo(
     body: schemas.PromoIn,
     cid: str = Depends(services.client_id),
-    db: sqlite3.Connection = Depends(get_db),
+    db: Database = Depends(get_db),
 ):
     code = services.normalize_code(body.code)
     if code not in config.PROMOS:
@@ -97,6 +96,6 @@ def apply_promo(
 
 
 @router.delete("/promo", response_model=schemas.CartOut)
-def remove_promo(cid: str = Depends(services.client_id), db: sqlite3.Connection = Depends(get_db)):
+def remove_promo(cid: str = Depends(services.client_id), db: Database = Depends(get_db)):
     db.execute("DELETE FROM cart_meta WHERE client_id=?", (cid,))
     return services.build_cart(db, cid)

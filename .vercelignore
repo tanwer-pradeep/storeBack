@@ -1,0 +1,7 @@
+.venv
+tests
+scripts
+data/productList
+data/store.db
+.pytest_cache
+__pycache__
