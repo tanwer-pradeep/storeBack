@@ -28,11 +28,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress/item%20%20%281%29.jpeg",
-      "/media/Dress/item%20%20%282%29.jpeg",
-      "/media/Dress/item%20%20%283%29.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-001/1-item-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-001/2-item-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-001/3-item-3.jpeg"
     ],
-    "size_chart_url": "/media/Dress/size%20chart.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-001/size-chart-size-chart.jpeg"
   },
   "dress-002": {
     "folder": "Dress (2)",
@@ -63,11 +63,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%282%29/item%20%281%29.jpeg",
-      "/media/Dress%20%282%29/item%20%282%29.jpeg",
-      "/media/Dress%20%282%29/item%20%283%29.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-002/1-item-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-002/2-item-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-002/3-item-3.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%282%29/size%20chart%20%282%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-002/size-chart-size-chart-2.jpeg"
   },
   "dress-003": {
     "folder": "Dress (3)",
@@ -98,11 +98,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%283%29/item%20%281%29.jpeg",
-      "/media/Dress%20%283%29/item%20%282%29.jpeg",
-      "/media/Dress%20%283%29/item%20%283%29.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-003/1-item-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-003/2-item-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-003/3-item-3.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%283%29/size%20chart%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-003/size-chart-size-chart---Copy.jpeg"
   },
   "dress-004": {
     "folder": "Dress (4)",
@@ -133,11 +133,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%284%29/WhatsApp%20Image%202026-12-06%20at%2010.50.53%20AM.jpeg",
-      "/media/Dress%20%284%29/WhatsApp%20Image%202026-12-06%20at%2010.50.54%20AM%20%281%29.jpeg",
-      "/media/Dress%20%284%29/WhatsApp%20Image%202026-12-06%20at%2010.50.54%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-004/1-WhatsApp-Image-2026-12-06-at-10.50.53-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-004/2-WhatsApp-Image-2026-12-06-at-10.50.54-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-004/3-WhatsApp-Image-2026-12-06-at-10.50.54-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%284%29/size%20chart%20-%20Copy%20%2813%29%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-004/size-chart-size-chart---Copy-13---Copy.jpeg"
   },
   "dress-005": {
     "folder": "Dress (5)",
@@ -168,14 +168,14 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%285%29/item%20%281%29.jpeg",
-      "/media/Dress%20%285%29/item%20%282%29.jpeg",
-      "/media/Dress%20%285%29/item%20%283%29.jpeg",
-      "/media/Dress%20%285%29/item%20%284%29.jpeg",
-      "/media/Dress%20%285%29/item%20%285%29.jpeg",
-      "/media/Dress%20%285%29/item%20%286%29.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-005/1-item-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-005/2-item-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-005/3-item-3.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-005/4-item-4.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-005/5-item-5.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-005/6-item-6.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%285%29/size%20chart%20-%20Copy%20%2812%29%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-005/size-chart-size-chart---Copy-12---Copy.jpeg"
   },
   "dress-006": {
     "folder": "Dress (6)",
@@ -206,12 +206,12 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%286%29/item%20%281%29.jpeg",
-      "/media/Dress%20%286%29/item%20%282%29.jpeg",
-      "/media/Dress%20%286%29/item%20%283%29.jpeg",
-      "/media/Dress%20%286%29/item%20%284%29.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-006/1-item-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-006/2-item-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-006/3-item-3.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-006/4-item-4.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%286%29/size%20chart%20-%20Copy%20%2811%29%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-006/size-chart-size-chart---Copy-11---Copy.jpeg"
   },
   "dress-007": {
     "folder": "Dress (7)",
@@ -242,11 +242,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%287%29/item%20%281%29.jpeg",
-      "/media/Dress%20%287%29/item%20%282%29.jpeg",
-      "/media/Dress%20%287%29/item%20%283%29.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-007/1-item-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-007/2-item-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-007/3-item-3.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%287%29/size%20chart%20-%20Copy%20%2810%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-007/size-chart-size-chart---Copy-10.jpeg"
   },
   "dress-008": {
     "folder": "Dress (8)",
@@ -277,12 +277,12 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%288%29/item%20%281%29.jpeg",
-      "/media/Dress%20%288%29/item%20%282%29.jpeg",
-      "/media/Dress%20%288%29/item%20%283%29.jpeg",
-      "/media/Dress%20%288%29/item%20%284%29.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-008/1-item-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-008/2-item-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-008/3-item-3.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-008/4-item-4.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%288%29/size%20chart%20-%20Copy%20%2810%29%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-008/size-chart-size-chart---Copy-10---Copy.jpeg"
   },
   "dress-009": {
     "folder": "Dress (9)",
@@ -313,12 +313,12 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%289%29/WhatsApp%20Image%202026-12-06%20at%2010.51.25%20AM%20%281%29.jpeg",
-      "/media/Dress%20%289%29/WhatsApp%20Image%202026-12-06%20at%2010.51.25%20AM%20%282%29.jpeg",
-      "/media/Dress%20%289%29/WhatsApp%20Image%202026-12-06%20at%2010.51.25%20AM.jpeg",
-      "/media/Dress%20%289%29/WhatsApp%20Image%202026-12-06%20at%2010.51.26%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-009/1-WhatsApp-Image-2026-12-06-at-10.51.25-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-009/2-WhatsApp-Image-2026-12-06-at-10.51.25-AM-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-009/3-WhatsApp-Image-2026-12-06-at-10.51.25-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-009/4-WhatsApp-Image-2026-12-06-at-10.51.26-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%289%29/size%20chart%20-%20Copy%20%289%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-009/size-chart-size-chart---Copy-9.jpeg"
   },
   "dress-010": {
     "folder": "Dress (10)",
@@ -349,11 +349,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2810%29/WhatsApp%20Image%202026-12-06%20at%2010.51.28%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2810%29/WhatsApp%20Image%202026-12-06%20at%2010.51.28%20AM%20%282%29.jpeg",
-      "/media/Dress%20%2810%29/WhatsApp%20Image%202026-12-06%20at%2010.51.28%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-010/1-WhatsApp-Image-2026-12-06-at-10.51.28-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-010/2-WhatsApp-Image-2026-12-06-at-10.51.28-AM-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-010/3-WhatsApp-Image-2026-12-06-at-10.51.28-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2810%29/size%20chart%20-%20Copy%20-%20Copy%20%283%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-010/size-chart-size-chart---Copy---Copy-3.jpeg"
   },
   "dress-011": {
     "folder": "Dress (11)",
@@ -384,11 +384,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2811%29/WhatsApp%20Image%202026-12-06%20at%2010.51.15%20AM%20%282%29.jpeg",
-      "/media/Dress%20%2811%29/WhatsApp%20Image%202026-12-06%20at%2010.51.18%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2811%29/WhatsApp%20Image%202026-12-06%20at%2010.51.18%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-011/1-WhatsApp-Image-2026-12-06-at-10.51.15-AM-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-011/2-WhatsApp-Image-2026-12-06-at-10.51.18-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-011/3-WhatsApp-Image-2026-12-06-at-10.51.18-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2811%29/size%20chart%20-%20Copy%20-%20Copy%20%284%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-011/size-chart-size-chart---Copy---Copy-4.jpeg"
   },
   "dress-012": {
     "folder": "Dress (12)",
@@ -419,11 +419,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2812%29/WhatsApp%20Image%202026-12-06%20at%2010.51.09%20AM.jpeg",
-      "/media/Dress%20%2812%29/WhatsApp%20Image%202026-12-06%20at%2010.51.11%20AM.jpeg",
-      "/media/Dress%20%2812%29/WhatsApp%20Image%202026-12-06%20at%2010.51.12%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-012/1-WhatsApp-Image-2026-12-06-at-10.51.09-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-012/2-WhatsApp-Image-2026-12-06-at-10.51.11-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-012/3-WhatsApp-Image-2026-12-06-at-10.51.12-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2812%29/size%20chart%20-%20Copy%20-%20Copy%20%285%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-012/size-chart-size-chart---Copy---Copy-5.jpeg"
   },
   "dress-013": {
     "folder": "Dress (13)",
@@ -454,11 +454,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2813%29/WhatsApp%20Image%202026-12-06%20at%2010.51.14%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2813%29/WhatsApp%20Image%202026-12-06%20at%2010.51.15%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2813%29/WhatsApp%20Image%202026-12-06%20at%2010.51.15%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-013/1-WhatsApp-Image-2026-12-06-at-10.51.14-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-013/2-WhatsApp-Image-2026-12-06-at-10.51.15-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-013/3-WhatsApp-Image-2026-12-06-at-10.51.15-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2813%29/size%20chart%20-%20Copy%20-%20Copy%20%286%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-013/size-chart-size-chart---Copy---Copy-6.jpeg"
   },
   "dress-014": {
     "folder": "Dress (14)",
@@ -489,11 +489,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2814%29/WhatsApp%20Image%202026-12-06%20at%2010.51.18%20AM%20%282%29.jpeg",
-      "/media/Dress%20%2814%29/WhatsApp%20Image%202026-12-06%20at%2010.51.19%20AM.jpeg",
-      "/media/Dress%20%2814%29/WhatsApp%20Image%202026-12-06%20at%2010.51.20%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-014/1-WhatsApp-Image-2026-12-06-at-10.51.18-AM-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-014/2-WhatsApp-Image-2026-12-06-at-10.51.19-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-014/3-WhatsApp-Image-2026-12-06-at-10.51.20-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2814%29/size%20chart%20-%20Copy%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-014/size-chart-size-chart---Copy---Copy.jpeg"
   },
   "dress-015": {
     "folder": "Dress (15)",
@@ -524,11 +524,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2815%29/WhatsApp%20Image%202026-12-06%20at%2010.51.21%20AM.jpeg",
-      "/media/Dress%20%2815%29/WhatsApp%20Image%202026-12-06%20at%2010.51.22%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2815%29/WhatsApp%20Image%202026-12-06%20at%2010.51.22%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-015/1-WhatsApp-Image-2026-12-06-at-10.51.21-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-015/2-WhatsApp-Image-2026-12-06-at-10.51.22-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-015/3-WhatsApp-Image-2026-12-06-at-10.51.22-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2815%29/size%20chart%20-%20Copy%20%282%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-015/size-chart-size-chart---Copy-2.jpeg"
   },
   "dress-016": {
     "folder": "Dress (16)",
@@ -559,11 +559,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2816%29/WhatsApp%20Image%202026-12-06%20at%2010.51.26%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2816%29/WhatsApp%20Image%202026-12-06%20at%2010.51.27%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2816%29/WhatsApp%20Image%202026-12-06%20at%2010.51.27%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-016/1-WhatsApp-Image-2026-12-06-at-10.51.26-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-016/2-WhatsApp-Image-2026-12-06-at-10.51.27-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-016/3-WhatsApp-Image-2026-12-06-at-10.51.27-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2816%29/size%20chart%20-%20Copy%20%282%29%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-016/size-chart-size-chart---Copy-2---Copy.jpeg"
   },
   "dress-017": {
     "folder": "Dress (17)",
@@ -594,11 +594,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2817%29/WhatsApp%20Image%202026-12-06%20at%2011.08.39%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2817%29/WhatsApp%20Image%202026-12-06%20at%2011.08.39%20AM.jpeg",
-      "/media/Dress%20%2817%29/WhatsApp%20Image%202026-12-06%20at%2011.08.40%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-017/1-WhatsApp-Image-2026-12-06-at-11.08.39-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-017/2-WhatsApp-Image-2026-12-06-at-11.08.39-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-017/3-WhatsApp-Image-2026-12-06-at-11.08.40-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2817%29/size%20chart%20-%20Copy%20%283%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-017/size-chart-size-chart---Copy-3.jpeg"
   },
   "dress-018": {
     "folder": "Dress (18)",
@@ -629,13 +629,13 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2818%29/WhatsApp%20Image%202026-12-06%20at%2011.08.41%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2818%29/WhatsApp%20Image%202026-12-06%20at%2011.08.41%20AM.jpeg",
-      "/media/Dress%20%2818%29/WhatsApp%20Image%202026-12-06%20at%2011.08.47%20AM.jpeg",
-      "/media/Dress%20%2818%29/WhatsApp%20Image%202026-12-06%20at%2011.08.48%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2818%29/WhatsApp%20Image%202026-12-06%20at%2011.08.49%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-018/1-WhatsApp-Image-2026-12-06-at-11.08.41-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-018/2-WhatsApp-Image-2026-12-06-at-11.08.41-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-018/3-WhatsApp-Image-2026-12-06-at-11.08.47-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-018/4-WhatsApp-Image-2026-12-06-at-11.08.48-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-018/5-WhatsApp-Image-2026-12-06-at-11.08.49-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2818%29/size%20chart%20-%20Copy%20%284%29%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-018/size-chart-size-chart---Copy-4---Copy.jpeg"
   },
   "dress-019": {
     "folder": "Dress (19)",
@@ -666,13 +666,13 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2819%29/WhatsApp%20Image%202026-12-06%20at%2011.08.48%20AM.jpeg",
-      "/media/Dress%20%2819%29/WhatsApp%20Image%202026-12-06%20at%2011.08.49%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2819%29/WhatsApp%20Image%202026-12-06%20at%2011.08.49%20AM%20%282%29.jpeg",
-      "/media/Dress%20%2819%29/WhatsApp%20Image%202026-12-06%20at%2011.08.50%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2819%29/WhatsApp%20Image%202026-12-06%20at%2011.08.50%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-019/1-WhatsApp-Image-2026-12-06-at-11.08.48-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-019/2-WhatsApp-Image-2026-12-06-at-11.08.49-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-019/3-WhatsApp-Image-2026-12-06-at-11.08.49-AM-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-019/4-WhatsApp-Image-2026-12-06-at-11.08.50-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-019/5-WhatsApp-Image-2026-12-06-at-11.08.50-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2819%29/size%20chart%20-%20Copy%20%284%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-019/size-chart-size-chart---Copy-4.jpeg"
   },
   "dress-020": {
     "folder": "Dress (20)",
@@ -703,11 +703,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2820%29/WhatsApp%20Image%202026-12-06%20at%2010.51.12%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2820%29/WhatsApp%20Image%202026-12-06%20at%2010.51.14%20AM.jpeg",
-      "/media/Dress%20%2820%29/WhatsApp%20Image%202026-12-06%20at%2011.08.51%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-020/1-WhatsApp-Image-2026-12-06-at-10.51.12-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-020/2-WhatsApp-Image-2026-12-06-at-10.51.14-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-020/3-WhatsApp-Image-2026-12-06-at-11.08.51-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2820%29/size%20chart%20-%20Copy%20%285%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-020/size-chart-size-chart---Copy-5.jpeg"
   },
   "dress-021": {
     "folder": "Dress (21)",
@@ -738,10 +738,10 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2821%29/WhatsApp%20Image%202026-12-06%20at%2011.08.50%20AM%20%282%29.jpeg",
-      "/media/Dress%20%2821%29/WhatsApp%20Image%202026-12-06%20at%2011.08.51%20AM%20%281%29.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-021/1-WhatsApp-Image-2026-12-06-at-11.08.50-AM-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-021/2-WhatsApp-Image-2026-12-06-at-11.08.51-AM-1.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2821%29/size%20chart%20-%20Copy%20%286%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-021/size-chart-size-chart---Copy-6.jpeg"
   },
   "dress-022": {
     "folder": "Dress (22)",
@@ -772,12 +772,12 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2822%29/WhatsApp%20Image%202026-12-06%20at%2011.08.53%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2822%29/WhatsApp%20Image%202026-12-06%20at%2011.08.53%20AM%20%282%29.jpeg",
-      "/media/Dress%20%2822%29/WhatsApp%20Image%202026-12-06%20at%2011.08.53%20AM.jpeg",
-      "/media/Dress%20%2822%29/WhatsApp%20Image%202026-12-06%20at%2011.08.54%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-022/1-WhatsApp-Image-2026-12-06-at-11.08.53-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-022/2-WhatsApp-Image-2026-12-06-at-11.08.53-AM-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-022/3-WhatsApp-Image-2026-12-06-at-11.08.53-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-022/4-WhatsApp-Image-2026-12-06-at-11.08.54-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2822%29/size%20chart%20-%20Copy%20%287%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-022/size-chart-size-chart---Copy-7.jpeg"
   },
   "dress-023": {
     "folder": "Dress (23)",
@@ -808,11 +808,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2823%29/WhatsApp%20Image%202026-12-06%20at%2011.08.51%20AM%20%282%29.jpeg",
-      "/media/Dress%20%2823%29/WhatsApp%20Image%202026-12-06%20at%2011.08.52%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2823%29/WhatsApp%20Image%202026-12-06%20at%2011.08.52%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-023/1-WhatsApp-Image-2026-12-06-at-11.08.51-AM-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-023/2-WhatsApp-Image-2026-12-06-at-11.08.52-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-023/3-WhatsApp-Image-2026-12-06-at-11.08.52-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2823%29/size%20chart%20-%20Copy%20%288%29.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-023/size-chart-size-chart---Copy-8.jpeg"
   },
   "dress-024": {
     "folder": "Dress (24)",
@@ -843,10 +843,10 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2824%29/WhatsApp%20Image%202026-12-04%20at%205.35.39%20PM%20%284%29.jpeg",
-      "/media/Dress%20%2824%29/WhatsApp%20Image%202026-12-06%20at%2011.08.54%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2824%29/WhatsApp%20Image%202026-12-06%20at%2011.08.54%20AM%20%282%29.jpeg",
-      "/media/Dress%20%2824%29/WhatsApp%20Image%202026-12-06%20at%2011.08.55%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-024/1-WhatsApp-Image-2026-12-04-at-5.35.39-PM-4.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-024/2-WhatsApp-Image-2026-12-06-at-11.08.54-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-024/3-WhatsApp-Image-2026-12-06-at-11.08.54-AM-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-024/4-WhatsApp-Image-2026-12-06-at-11.08.55-AM.jpeg"
     ],
     "size_chart_url": null
   },
@@ -879,11 +879,11 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2825%29/WhatsApp%20Image%202026-12-06%20at%2010.50.57%20AM.jpeg",
-      "/media/Dress%20%2825%29/WhatsApp%20Image%202026-12-06%20at%2010.51.02%20AM.jpeg",
-      "/media/Dress%20%2825%29/WhatsApp%20Image%202026-12-06%20at%2010.51.03%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-025/1-WhatsApp-Image-2026-12-06-at-10.50.57-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-025/2-WhatsApp-Image-2026-12-06-at-10.51.02-AM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-025/3-WhatsApp-Image-2026-12-06-at-10.51.03-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2825%29/size%20chart%20-%20Copy%20%285%29%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-025/size-chart-size-chart---Copy-5---Copy.jpeg"
   },
   "dress-026": {
     "folder": "Dress (26)",
@@ -914,10 +914,10 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2826%29/WhatsApp%20Image%202026-12-06%20at%2010.50.55%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2826%29/WhatsApp%20Image%202026-12-06%20at%2010.50.55%20AM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-026/1-WhatsApp-Image-2026-12-06-at-10.50.55-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-026/2-WhatsApp-Image-2026-12-06-at-10.50.55-AM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2826%29/size%20chart%20-%20Copy%20%286%29%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-026/size-chart-size-chart---Copy-6---Copy.jpeg"
   },
   "dress-027": {
     "folder": "Dress (27)",
@@ -948,10 +948,10 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2827%29/WhatsApp%20Image%202026-12-06%20at%2011.08.55%20AM%20%281%29.jpeg",
-      "/media/Dress%20%2827%29/WhatsApp%20Image%202026-12-06%20at%2011.08.55%20AM%20%282%29.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-027/1-WhatsApp-Image-2026-12-06-at-11.08.55-AM-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-027/2-WhatsApp-Image-2026-12-06-at-11.08.55-AM-2.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2827%29/size%20chart%20-%20Copy%20%288%29%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-027/size-chart-size-chart---Copy-8---Copy.jpeg"
   },
   "dress-028": {
     "folder": "Dress (28)",
@@ -982,15 +982,15 @@
     "description": null,
     "category": "DRESSES",
     "images": [
-      "/media/Dress%20%2828%29/item%20%20%281%29.jpeg",
-      "/media/Dress%20%2828%29/item%20%20%282%29.jpeg",
-      "/media/Dress%20%2828%29/item%20%20%283%29.jpeg",
-      "/media/Dress%20%2828%29/item%20%20%284%29.jpeg",
-      "/media/Dress%20%2828%29/item%20%20%285%29.jpeg",
-      "/media/Dress%20%2828%29/item%20%20%286%29.jpeg",
-      "/media/Dress%20%2828%29/WhatsApp%20Image%202026-12-04%20at%205.35.39%20PM.jpeg",
-      "/media/Dress%20%2828%29/WhatsApp%20Image%202026-12-04%20at%205.35.40%20PM.jpeg"
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-028/1-item-1.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-028/2-item-2.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-028/3-item-3.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-028/4-item-4.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-028/5-item-5.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-028/6-item-6.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-028/7-WhatsApp-Image-2026-12-04-at-5.35.39-PM.jpeg",
+      "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-028/8-WhatsApp-Image-2026-12-04-at-5.35.40-PM.jpeg"
     ],
-    "size_chart_url": "/media/Dress%20%2828%29/size%20chart%20-%20Copy%20%287%29%20-%20Copy.jpeg"
+    "size_chart_url": "https://uwj4yg4pdzkffscp.public.blob.vercel-storage.com/products/dress-028/size-chart-size-chart---Copy-7---Copy.jpeg"
   }
 }
