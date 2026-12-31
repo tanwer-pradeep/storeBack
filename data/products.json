@@ -2,8 +2,8 @@
   "dress-001": {
     "folder": "Dress",
     "title": "Snow White Rose-Pin Shirt Set",
-    "price": 1499,
-    "original_price": null,
+    "price": 899,
+    "original_price": 1199,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -17,10 +17,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -37,8 +34,8 @@
   "dress-002": {
     "folder": "Dress (2)",
     "title": "Blush Bloom Rose-Cuff Shirt",
-    "price": 1499,
-    "original_price": null,
+    "price": 899,
+    "original_price": 1199,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -52,10 +49,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -72,8 +66,8 @@
   "dress-003": {
     "folder": "Dress (3)",
     "title": "Peach Blossom Organza Saree",
-    "price": 1499,
-    "original_price": null,
+    "price": 1199,
+    "original_price": 1599,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -87,10 +81,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -107,8 +98,8 @@
   "dress-004": {
     "folder": "Dress (4)",
     "title": "Scarlet Gold Blossom Saree",
-    "price": 1499,
-    "original_price": null,
+    "price": 999,
+    "original_price": 1299,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -122,10 +113,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -142,8 +130,8 @@
   "dress-005": {
     "folder": "Dress (5)",
     "title": "Ivory Rosebud Anarkali Set",
-    "price": 1499,
-    "original_price": null,
+    "price": 999,
+    "original_price": 1299,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -157,10 +145,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -180,8 +165,8 @@
   "dress-006": {
     "folder": "Dress (6)",
     "title": "Pink Petal Butterfly Saree",
-    "price": 1499,
-    "original_price": null,
+    "price": 999,
+    "original_price": 1299,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -195,10 +180,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -216,8 +198,8 @@
   "dress-007": {
     "folder": "Dress (7)",
     "title": "Pink Daisy Textured Jacket",
-    "price": 1499,
-    "original_price": null,
+    "price": 899,
+    "original_price": 1199,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -231,10 +213,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -251,8 +230,8 @@
   "dress-008": {
     "folder": "Dress (8)",
     "title": "Ivory Rosette Wrap Blazer Set",
-    "price": 1499,
-    "original_price": null,
+    "price": 899,
+    "original_price": 1199,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -266,10 +245,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -287,8 +263,8 @@
   "dress-009": {
     "folder": "Dress (9)",
     "title": "Bubblegum Rose-Wrap Blazer Set",
-    "price": 1499,
-    "original_price": null,
+    "price": 1299,
+    "original_price": 1799,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -302,10 +278,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -323,8 +296,8 @@
   "dress-010": {
     "folder": "Dress (10)",
     "title": "Noir Gold-Button Military Blazer",
-    "price": 1499,
-    "original_price": null,
+    "price": 899,
+    "original_price": 1199,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -338,10 +311,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -358,8 +328,8 @@
   "dress-011": {
     "folder": "Dress (11)",
     "title": "Pink Pinstripe Blazer Set",
-    "price": 1499,
-    "original_price": null,
+    "price": 899,
+    "original_price": 1199,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -373,10 +343,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -393,8 +360,8 @@
   "dress-012": {
     "folder": "Dress (12)",
     "title": "Pink Tweed Pearl-Button Jacket",
-    "price": 1499,
-    "original_price": null,
+    "price": 899,
+    "original_price": 1199,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -408,10 +375,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -428,8 +392,8 @@
   "dress-013": {
     "folder": "Dress (13)",
     "title": "Midnight Gold-Cuff Blazer Set",
-    "price": 1499,
-    "original_price": null,
+    "price": 999,
+    "original_price": 1299,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -443,10 +407,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -463,8 +424,8 @@
   "dress-014": {
     "folder": "Dress (14)",
     "title": "Noir Gold-Leaf Waistcoat Set",
-    "price": 1499,
-    "original_price": null,
+    "price": 999,
+    "original_price": 1299,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -478,10 +439,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -498,8 +456,8 @@
   "dress-015": {
     "folder": "Dress (15)",
     "title": "Pink Sweetheart Embroidered Co-ord",
-    "price": 1499,
-    "original_price": null,
+    "price": 899,
+    "original_price": 1199,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -513,10 +471,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -533,8 +488,8 @@
   "dress-016": {
     "folder": "Dress (16)",
     "title": "Noir Ivory-Lapel Set",
-    "price": 1499,
-    "original_price": null,
+    "price": 999,
+    "original_price": 1299,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -548,10 +503,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -568,8 +520,8 @@
   "dress-017": {
     "folder": "Dress (17)",
     "title": "Cocoa Half-Zip Sweatshirt Set",
-    "price": 1499,
-    "original_price": null,
+    "price": 1299,
+    "original_price": 1799,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -583,10 +535,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -603,8 +552,8 @@
   "dress-018": {
     "folder": "Dress (18)",
     "title": "Midnight New York Zip-Up Set",
-    "price": 1499,
-    "original_price": null,
+    "price": 999,
+    "original_price": 1299,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -618,10 +567,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -640,8 +586,8 @@
   "dress-019": {
     "folder": "Dress (19)",
     "title": "Navy Collar Half-Zip Sweatshirt",
-    "price": 1499,
-    "original_price": null,
+    "price": 1299,
+    "original_price": 1799,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -655,10 +601,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -677,8 +620,8 @@
   "dress-020": {
     "folder": "Dress (20)",
     "title": "Oat Tailored Vest & Wide-Leg Set",
-    "price": 1499,
-    "original_price": null,
+    "price": 1199,
+    "original_price": 1599,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -692,10 +635,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -712,8 +652,8 @@
   "dress-021": {
     "folder": "Dress (21)",
     "title": "Mocha Half-Zip Pullover",
-    "price": 1499,
-    "original_price": null,
+    "price": 899,
+    "original_price": 1199,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -727,10 +667,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -746,8 +683,8 @@
   "dress-022": {
     "folder": "Dress (22)",
     "title": "Plum Cozy Crewneck Sweatshirt",
-    "price": 1499,
-    "original_price": null,
+    "price": 999,
+    "original_price": 1299,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -761,10 +698,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -782,8 +716,8 @@
   "dress-023": {
     "folder": "Dress (23)",
     "title": "Snow White Ribbed Cami Top",
-    "price": 1499,
-    "original_price": null,
+    "price": 1299,
+    "original_price": 1799,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -797,10 +731,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -817,8 +748,8 @@
   "dress-024": {
     "folder": "Dress (24)",
     "title": "Oat Milk Classic Hoodie",
-    "price": 1499,
-    "original_price": null,
+    "price": 1199,
+    "original_price": 1599,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -832,10 +763,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -852,8 +780,8 @@
   "dress-025": {
     "folder": "Dress (25)",
     "title": "Lemon Blossom Organza Saree",
-    "price": 1499,
-    "original_price": null,
+    "price": 1199,
+    "original_price": 1599,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -867,10 +795,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -887,8 +812,8 @@
   "dress-026": {
     "folder": "Dress (26)",
     "title": "Blush Lotus Painted Saree",
-    "price": 1499,
-    "original_price": null,
+    "price": 999,
+    "original_price": 1299,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -902,10 +827,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -921,8 +843,8 @@
   "dress-027": {
     "folder": "Dress (27)",
     "title": "Sand Tie-Waist Wrap Cardigan",
-    "price": 1499,
-    "original_price": null,
+    "price": 999,
+    "original_price": 1299,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -936,10 +858,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
@@ -955,8 +874,8 @@
   "dress-028": {
     "folder": "Dress (28)",
     "title": "Midnight Lace-Bodice Maxi Dress",
-    "price": 1499,
-    "original_price": null,
+    "price": 1199,
+    "original_price": 1599,
     "vibe": null,
     "badge": null,
     "badge_type": null,
@@ -970,10 +889,7 @@
       "M",
       "L",
       "XL",
-      "2XL",
-      "3XL",
-      "4XL",
-      "5XL"
+      "2XL"
     ],
     "fabric": null,
     "fit_notes": null,
